@@ -22,25 +22,25 @@ The Alliance of economic centers in the North have effectively emancipated thems
 The centro of Rome is a hotly contested political theatre of conflict, with factions from all over Italy vying for control. The rivalries occasionally flare up as genuine street warfare, usually settled in backroom deals and chalked up to anarchist strife.
 
 ######IN ROMA2032...
-The population of undocumented, stateless, rightless individuals (clandestini) has burgeoned to over 10 million people; consisting mainly of refugees, fugitives, and the scurf of other factions; Northern Italians can now risk losing citizenship if they do not actively participate in consumerism, or worse, cannot maintain their debts; subjects of the Papal States can be excommunicated; and La Famiglia disavows problematic civilians in the south. 
+The population of undocumented, stateless, rightless individuals ([[clandestini]]) has burgeoned to over 10 million people; consisting mainly of refugees, fugitives, and the scurf of other factions; Northern Italians can now risk losing citizenship if they do not actively participate in consumerism, (or worse, cannot maintain their debts); subjects of the [[Papal States]] can be excommunicated; and [[La Famiglia]] disavows problematic civilians in the south. 
 
 ######IN ROMA2032...
-Due to the broadening of popular anti-Zingari legislation, anyone can now be declared a ‘Zingaro’ by the powers that be; once upon the word meant ‘gypsy’, but after relentless persecution thinning the numbers of this already scarce populace the term now more accurately means ‘public enemy’. Zingari are hounded mercilessly by all the factions of Italy, regardless of affiliation or context. The best an apprehended Zingaro can hope for is to ‘disappear’.
+Due to the broadening of popular anti-[[Zingari]] legislation, anyone can now be declared a ‘Zingaro’ by the powers that be; once upon the word meant ‘gypsy’, but after relentless persecution thinning the numbers of this already scarce populace the term now more accurately means ‘public enemy’. Zingari are hounded mercilessly by all the factions of Italy, regardless of affiliation or context. The best an apprehended Zingaro can hope for is to ‘disappear’.
 
 ######IN ROMA2032...
-The island of Elba has been transformed into a prison colony, and exists as an anarchic, unadministered dumping ground for all manner of society’s unwanted scum. From refugees to criminals, fugitivies, clandestini to the luckiest of Zingeri- every ride to Elba is a one-way ticket. Paradoxically, life on Elba has perhaps the greatest equality and humanity in all of Italy (although living conditions are poor).
+The island of [[Elba]] has been transformed into a prison colony, and exists as an anarchic, unadministered dumping ground for all manner of society’s unwanted scum. From refugees to criminals, fugitivies, clandestini to the luckiest of Zingari- every ride to Elba is a one-way ticket. Paradoxically, life on Elba has perhaps the greatest equality and humanity in all of Italy (although living conditions are poor).
 
 ######IN ROMA2032...
-Underground rebel groups of clandestini and anarchist hacktivists inhabit the subterranean catacombs and sewers of old Rome. Beneath the noses of the factions above they work to subvert their stranglehold on Italy in futility. Above ground, extreme-right street gangs seek a more direct solution: to sieze power and reinstate Italy through sheer force.
+Underground rebel groups of clandestini and [[anarchist]] hacktivists inhabit the subterranean catacombs and sewers of old Rome. Beneath the noses of the factions above they work to subvert their stranglehold on Italy in futility. Above ground, extreme-right [[futuristi]] street gangs seek a more direct solution: to sieze power and remake Italy through sheer force.
 
 ######IN ROMA2032...
 No progress has been made on public works and infrastructure projects for decades. The city is encrusted with with successive layers of unfinished construction, semi-erected scaffolding, abandoned excavations, and tattered safety barriers. Every year the destitute government promises more similar such projects, and adds to the the scabs of deceit upon the face of the city with yet more empty preparations.
 
 ######IN ROMA2032...
-Private metanet cabling and antennae strangulate the ancient walls, windows, and rooftops. Neon lights, graffiti and flickering screens adorn the laneways, monuments, and churches, alongside crumbling marble statues and columns. 
+Private [[metanet]] cabling and antennae strangulate the ancient walls, windows, and rooftops. Neon lights, graffiti and flickering screens adorn the laneways, monuments, and churches, alongside crumbling marble statues and columns. 
  
 ######IN ROMA2032...
-The Polizia, the Carabinieri, as well as a throng of private security corp rentacops patrol the beat; each frequently implement conflicting laws and regulations on shared zones (each a revenue-raising program in all-but-name).
+The [[Polizia]], the [[Carabinieri]], as well as a throng of private security corp 'vigilanti' rent-a-cops patrol the beat; each frequently implement conflicting laws and regulations on shared zones (each a revenue-raising program in all-but-name).
 
 ######IN ROMA2032...
-The judiciary remains a separate faction in and of it’s own right, having divorced itself from The Republic proper, supposedly to uphold individual rights and mediate between the bickering factions. However it is a well known fact that the stain of corruption and conflict of interest runs deep in it’s foundations. Troublesome advocates and magistrates are quickly dismissed without the backing of one or more factions.
+[[La Magistratura]] (the judiciary) remains a separate faction in and of it’s own right, having divorced itself from The Republic proper and merged with the military and Carabineri, ostensibly to uphold individual rights and mediate between the bickering factions. However it is a well known fact that the stain of corruption and conflict of interest runs deep in it’s foundations. Troublesome advocates and magistrates are quickly dismissed without the backing of one or more factions.
