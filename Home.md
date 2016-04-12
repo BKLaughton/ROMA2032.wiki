@@ -1,7 +1,4 @@
-Welcome to the ROMA2032 wiki!
-
-# ROMA2032
-_A near-future cyberpunk setting based in an (even more) dysfunctional Italy._
+_ROMA2032 is a near-future cyberpunk setting based in an (even more) dysfunctional Italy._
 
 ######IN ROMA2032...
 Silvio Berlusconi is still alive, and still prime Minister, though he lives on life support and true power is held and real power is held by his circle of cronies.
